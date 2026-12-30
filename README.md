@@ -32,7 +32,7 @@ Video is processed on your computer. SitRight never saves or uploads it.
 
 ## Install
 
-You need a webcam and Python 3.7 to 3.11.
+You need a webcam and Python 3.9 to 3.12.
 
 ```bash
 git clone https://github.com/AreyanR/SitRight.git
